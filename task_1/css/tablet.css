@@ -1,0 +1,35 @@
+@media (max-width: 990px) {
+    form[name='pairForm'] {
+        flex-direction: column;
+    }
+
+    .input-container {
+        width: 100%;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+
+    .list-container {
+        flex-direction: column;
+    }
+
+    #pairList {
+        width: 100%;
+    }
+
+    .control-buttons {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .control-buttons > button {
+        width: 30%;
+    }
+
+    button#deleteBtn {
+        margin-top: 0;
+    }
+}
