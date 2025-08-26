@@ -2,4 +2,8 @@
     .control-buttons > button {
         width: 20%;
     }
+
+    .modal-wrapper {
+        width: 50%;
+    }
 }

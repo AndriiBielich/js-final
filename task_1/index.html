@@ -12,7 +12,7 @@
   <body>
     <div class="wrapper">
       <h1>Test</h1>
-      <form name="pairForm">
+      <form id="pairForm" name="pairForm">
         <h3>Name/Value Pair</h3>
         <div class="input-container">
           <input type="text" name="pair" id="pair" placeholder="Name=Value">
@@ -29,6 +29,16 @@
           <button id="sortByNameBtn">Sort by Name</button>
           <button id="sortByValueBtn">Sort by Value</button>
           <button id="deleteBtn">Delete</button>
+        </div>
+      </div>
+    </div>
+    <div id="confirmWindow" class="modal-window">
+      <div class="modal-wrapper">
+        <h2 class="modal-window-title">Confirm Action</h2>
+        <p class="modal-window-description">This name already exist. Are you sure you want to change its value?</p>
+        <div class="modal-buttons">
+          <button id="confirmBtn">Confirm</button>
+          <button id="cancelBtn">Cancel</button>
         </div>
       </div>
     </div>

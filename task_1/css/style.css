@@ -57,6 +57,10 @@ form[name='pairForm'] > h3, .list-container > h3 {
     display: none;
 }
 
+.show {
+    display: block;
+}
+
 input[name='pair'] {
     padding: 8px 5px;
     border: 1px solid lightgray;
@@ -96,6 +100,11 @@ input[name='pair'] {
     padding: 8px;
     height: 65vh;
     width: 75%;
+    overflow-y: scroll;
+}
+
+li.selected {
+    background-color: red;
 }
 
 .control-buttons {
@@ -137,8 +146,81 @@ button#deleteBtn {
     transition: background-color 0.5s ease, transform 0.3s ease;
 }
 
-button#deleteBtn :hover {
+button#deleteBtn:hover {
     background-color: #d32f2f;
     transform: translateY(-1px);
     transition: background-color 0.5s ease, transform 0.3s ease;
+}
+
+button#deleteBtn:disabled {
+    background-color: #ecb8b8;
+}
+
+.modal-window {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    z-index: 100;
+    background-color: #000000;
+    opacity: 0.8;
+    display: none;
+}
+
+.show-modal-window {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-wrapper {
+    background-color: #FFFFFF;
+    padding: 16px;
+    border-radius: 8px;
+    width: 30%;
+}
+
+.modal-window-title {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.modal-buttons button {
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 0 5px;
+    width: 45%;
+}
+
+#confirmBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#confirmBtn:hover {
+    background-color: #45a049;
+    transform: translateY(-1px);
+}
+
+#cancelBtn {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+#cancelBtn:hover {
+    background-color: #d5d5d5;
 }
