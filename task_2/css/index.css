@@ -1,0 +1,44 @@
+.users-container {
+    width: 80%;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.user {
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.more-details {
+    width: 130px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #4a90e2, #357ab8);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.more-details:hover {
+    background: linear-gradient(135deg, #357ab8, #2c5e91);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.more-details:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}

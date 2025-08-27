@@ -1,0 +1,64 @@
+.user-info {
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    margin: 25px auto;
+    width: 80%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.fetch-posts, .more-details {
+    text-transform: uppercase;
+    width: 90%;
+    margin: 0 auto;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #4a90e2, #357ab8);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+}
+
+.more-details {
+    text-align: center;
+}
+
+.more-details:hover {
+    background: linear-gradient(135deg, #357ab8, #2c5e91);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.more-details:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.posts-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.post {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 16px;
+    min-height: 100px;
+}
